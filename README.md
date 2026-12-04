@@ -7,6 +7,8 @@
 </a>
 
 <p>
+  <a href="https://seneralkan.github.io"><img src="https://img.shields.io/badge/Website-seneralkan.github.io-2c5364?style=for-the-badge&logo=astro&logoColor=white" alt="Website" /></a>
+  <a href="https://seneralkan.github.io/cv/"><img src="https://img.shields.io/badge/CV-Read-203a43?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
   <a href="https://www.linkedin.com/in/seneralkan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Kaggle-Master-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Master" />
   <img src="https://komarev.com/ghpvc/?username=seneralkan&style=for-the-badge&color=2c5364&label=Profile+Views" alt="Profile views" />
@@ -93,6 +95,14 @@ var sener = Engineer{
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
+
+---
+
+## ✍️ Latest Writing
+
+<!-- BLOG-POST-LIST:START -->
+More on [seneralkan.github.io/writing](https://seneralkan.github.io/writing/).
+<!-- BLOG-POST-LIST:END -->
 
 ---
 

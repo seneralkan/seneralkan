@@ -1,0 +1,27 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - id: feed
+        name: Skip until the first post is published
+        run: |
+          if curl -fsSL https://seneralkan.github.io/rss.xml | grep -q '<item>'; then
+            echo "has_posts=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.feed.outputs.has_posts == 'true'
+        uses: actions/checkout@v7
+      - if: steps.feed.outputs.has_posts == 'true'
+        uses: gautamkrishnar/blog-post-workflow@1.9.8
+        with:
+          feed_list: https://seneralkan.github.io/rss.xml
+          max_post_count: 5
